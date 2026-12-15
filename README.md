@@ -10,7 +10,11 @@ I’m Colton, a **full-stack engineer in Texas** with 8+ years building web and 
 
 ### The cabin in the banner
 
-My family rents out [floating cabins on Baffin Bay](https://clowry.co/project/baffin-cabins/). I built our booking calendar so we can update availability from a phone out on the water.
+I grew up on the water in Aransas Pass, down on the South Texas coast. My family has fished commercially since the 1950s, and I learned to fish when I was little.
+
+I went on to graduate from the University of Texas at Austin as a first-generation college student. These days, I get to write software for my family back home.
+
+I built the booking calendar for our [floating cabins on Baffin Bay](https://clowry.co/project/baffin-cabins/) so we can update availability from a phone out on the water.
 
 **What if a gift card payment clears just as the connection drops?** I used the order ID to make retries safe. In one test, I sent eight requests at once for the same paid order. All eight returned the same gift ID.
 
