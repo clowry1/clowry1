@@ -26,14 +26,14 @@ I built the [booking calendar](https://baffincabins.com/availability) for our [f
 
 - **[Wunup](https://www.wunup.app/)** — I co-founded a fitness app and shipped the iOS rewrite from Flutter to React Native and Expo in **three weeks**. We grew from 80 to 500+ users in six months.
 - **[Kitchly](https://www.kitchlyapp.com/hackathon)** — I built a React Native app that turns a cooking video into an editable recipe. Paste a link, check what’s already in your pantry, and add what’s missing to your grocery list. [Read the article](https://clowry.co/blog/kitchly-project-overview/) · [Watch the demo](https://www.youtube.com/watch?v=cVmv7uYjz0s)
-- **[Rocket Dollar](https://www.rocketdollar.com/)** — I joined as the third software engineer. I wrote the backend for retirement account transfers and helped build tools that saved our operations team over an hour per customer.
+- **[Rocket Dollar](https://www.rocketdollar.com/)** — I joined as the third software engineer. I wrote full-stack features at Rocket Dollar in our Python/Flask API and our React frontend. I built systems that handled the transferring of over $650 million in retirement funds from when I joined in 2018 to my departure in 2022.
 - **[JST Adventures](https://clowry.co/project/jst-adventures/)** — I built a Next.js storefront for a pen maker. Linking Stripe payments to orders in PostgreSQL lets the owner see which promotions led to sales.
-- **[BJSS](https://www.cgi.com/en/CGI-completes-acquisition-UK-based-BJSS-deepening-presence-across-key-commercial-industries-public-sector)** — I helped bet365 launch in five U.S. states and built a React dashboard to monitor internal services and third-party APIs.
+- **[BJSS](https://www.cgi.com/en/CGI-completes-acquisition-UK-based-BJSS-deepening-presence-across-key-commercial-industries-public-sector)** — This was my first taste of corporate technology consulting. I was one of five employees in our Manhattan office to be chosen to work abroad in Manchester, England. I lived and worked in Manchester for 6 months to help our client, bet365 launch their services in five U.S. states. I also led a greenfield project that monitored internal services and third-party APIs.
 - **[Hill Country Aid & Relief](https://hillcountryaid.org/)** — As CTO and board member, I built the website and volunteer signup tools for our disaster relief work in Texas.
 
-### The people who shaped me
+### The people who shaped my career
 
-I was 19 when I fixed [Henry Yoshida](https://www.linkedin.com/in/henryyoshida/)’s phone at the Genius Bar in Austin. He recruited me from Apple to intern at Honest Dollar while I was in college. I stayed until Goldman Sachs acquired the company, and the product later became Marcus Invest. Henry is still one of my closest friends.
+I was 19 when I fixed [Henry Yoshida](https://www.linkedin.com/in/henryyoshida/)’s phone at the Genius Bar in Austin. He recruited me from Apple to intern at Honest Dollar while I was in college. I stayed until Goldman Sachs acquired the company, and the product later became Marcus Invest. Henry is still a very good friend and business mentor.
 
 A few years later, I joined Henry at **Rocket Dollar**. That’s where I grew up as a software engineer. I got to learn from some of the best.
 
