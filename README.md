@@ -18,9 +18,7 @@ My [latest 3D prints](https://clowry.co/blog/what-ive-been-3d-printing-lately/) 
 
 ### The cabin in the banner
 
-I grew up on the water in Aransas Pass, down on the South Texas coast. My family has fished commercially since the 1950s, and I learned to fish when I was very young.
-
-I went on to graduate from the University of Texas at Austin as a first-generation college student. These days, I get to write software for my family back home.
+I grew up on the water in Aransas Pass, down on the South Texas coast. My family has fished commercially since the 1950s, and I learned to fish when I was very young. We now run a fishing cabin rental and guided fishing service called Baffin Cabins. I've been able to write some custom software for us, which has been rewarding.
 
 I built the [booking calendar](https://baffincabins.com/availability) for our [floating cabins on Baffin Bay](https://baffincabins.com/) so we can update availability from a phone out on the water. Although my dad does not want to use a checkout flow, I did integrate the ability to [purchase a gift card online](https://baffincabins.com/gift-cards) and I wrote an integration with Printify so we can offer merch in an [online store](https://baffincabins.com/store).
 
