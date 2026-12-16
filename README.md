@@ -10,11 +10,11 @@ I’m Colton, a **full-stack engineer in Texas** with 8+ years building web and 
 
 ### The cabin in the banner
 
-I grew up on the water in Aransas Pass, down on the South Texas coast. My family has fished commercially since the 1950s, and I learned to fish when I was little.
+I grew up on the water in Aransas Pass, down on the South Texas coast. My family has fished commercially since the 1950s, and I learned to fish when I was very young.
 
 I went on to graduate from the University of Texas at Austin as a first-generation college student. These days, I get to write software for my family back home.
 
-I built the booking calendar for our [floating cabins on Baffin Bay](https://clowry.co/project/baffin-cabins/) so we can update availability from a phone out on the water.
+I built the [booking calendar](https://baffincabins.com/availability) for our [floating cabins on Baffin Bay](https://baffincabins.com/) so we can update availability from a phone out on the water. Although my dad does not want to use a checkout flow, I did integrate the ability to [purchase a gift card online](https://baffincabins.com/gift-cards) and I wrote an integration with Printify so we can offer merch in an [online store](https://baffincabins.com/store).
 
 **What if a gift card payment clears just as the connection drops?** I used the order ID to make retries safe. In one test, I sent eight requests at once for the same paid order. All eight returned the same gift ID.
 
@@ -23,6 +23,26 @@ I built the booking calendar for our [floating cabins on Baffin Bay](https://clo
 ### Selected work
 
 - **Wunup** — I co-founded a fitness app and shipped the iOS rewrite from Flutter to React Native and Expo in **three weeks**. We grew from 80 to 500+ users in six months.
+- **Kitchly** — I built a React Native app that turns a cooking video into an editable recipe. Paste a link, check what’s already in your pantry, and add what’s missing to your grocery list. [Read the article](https://clowry.co/blog/kitchly-project-overview/) · [Watch the demo](https://www.youtube.com/watch?v=cVmv7uYjz0s)
+- **[Rocket Dollar](https://www.rocketdollar.com/)** — I joined as the third software engineer. I wrote the backend for retirement account transfers and helped build tools that saved our operations team over an hour per customer.
 - **[JST Adventures](https://clowry.co/project/jst-adventures/)** — I built a Next.js storefront for a pen maker. Linking Stripe payments to orders in PostgreSQL lets the owner see which promotions led to sales.
 - **BJSS** — I helped bet365 launch in five U.S. states and built a React dashboard to monitor internal services and third-party APIs.
 - **[Hill Country Aid & Relief](https://hillcountryaid.org/)** — As CTO and board member, I built the website and volunteer signup tools for our disaster relief work in Texas.
+
+### The people who shaped me
+
+I was 19 when I fixed [Henry Yoshida](https://www.linkedin.com/in/henryyoshida/)’s phone at the Genius Bar in Austin. He recruited me from Apple to intern at Honest Dollar while I was in college. I stayed until Goldman Sachs acquired the company, and the product later became Marcus Invest. Henry is still one of my closest friends.
+
+A few years later, I joined Henry at **Rocket Dollar**. That’s where I grew up as a software engineer. I got to learn from some of the best.
+
+[Chris Palmisano](https://www.linkedin.com/in/cmpalmisano/) had served as a Marine Corps officer and led teams at Google. Watching him run operations at a small startup showed me the kind of leader I wanted to become.
+
+**Ryan Martinez** joined as a founding engineer straight out of high school. He’d already built an app for investing spare change. His instinct to try an idea by building it rubbed off on me.
+
+[Krista Goralczyk](https://github.com/kristajg) was my senior engineer and became a mentor in both programming and life. She’s also a gifted artist. Her website inspired the redesign of my own.
+
+[Mike Panzarella](https://www.linkedin.com/in/mpanzarella/) helped launch Square’s bank and worked on Green Dot’s partnership with Apple. He joined Rocket Dollar as an investor, then became our chief product officer. He taught our team of four engineers how to decide what was worth building.
+
+By the time I left Rocket Dollar, I’d helped interview, onboard and mentor at least five more engineers. That was one way I could pass on what those five people had given me.
+
+Mike’s influence followed me to Wunup. My co-founder and I flew to Mexico for three days of product sessions with him. Those conversations led me to rewrite our Flutter app in React Native. As Wunup’s only engineer, I could now use TypeScript for both the app and our existing NestJS backend.
