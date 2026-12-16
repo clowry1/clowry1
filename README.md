@@ -4,9 +4,17 @@
   <img width="100%" alt="Colton Lowry · A floating cabin and a skiff on Baffin Bay, Texas" src="https://raw.githubusercontent.com/clowry1/clowry1/main/art/sunset.svg">
 </picture>
 
-I’m Colton, a **full-stack engineer in Texas** with 8+ years building web and mobile products. I run [Surface & System](https://surfaceandsystem.com/) and I’m open to full-time engineering roles.
+I’m Colton, a **full-stack engineer in Texas** with 8+ years building web and mobile products.
 
 **[Portfolio](https://clowry.co/)** · **[Résumé](https://clowry.co/resume/)** · **[LinkedIn](https://www.linkedin.com/in/coltonlowry/)** · **[Contact](https://clowry.co/contact/)**
+
+### Current Work
+
+I run [Surface & System](https://surfaceandsystem.com/), where I build custom software for small businesses. I also serve as CTO of [Hill Country Aid & Relief](https://hillcountryaid.org/). I’m looking for my next **full-time engineering role**.
+
+One of the best parts of being back home is spending time with my family, especially getting to know my niece, who was born in July 2026. I’m helping my dad and brother build our third floating cabin at [Baffin Cabins](https://baffincabins.com/).
+
+My [latest 3D prints](https://clowry.co/blog/what-ive-been-3d-printing-lately/) range from a GTA 6 map to a set of bright yellow fishing rod holders for my dad.
 
 ### The cabin in the banner
 
@@ -16,17 +24,13 @@ I went on to graduate from the University of Texas at Austin as a first-generati
 
 I built the [booking calendar](https://baffincabins.com/availability) for our [floating cabins on Baffin Bay](https://baffincabins.com/) so we can update availability from a phone out on the water. Although my dad does not want to use a checkout flow, I did integrate the ability to [purchase a gift card online](https://baffincabins.com/gift-cards) and I wrote an integration with Printify so we can offer merch in an [online store](https://baffincabins.com/store).
 
-**What if a gift card payment clears just as the connection drops?** I used the order ID to make retries safe. In one test, I sent eight requests at once for the same paid order. All eight returned the same gift ID.
-
-[Python retry test](https://github.com/clowry1/clowry1/tree/main/examples/one-gift) · [TypeScript pixel art](https://github.com/clowry1/clowry1/tree/main/art)
-
 ### Selected work
 
-- **Wunup** — I co-founded a fitness app and shipped the iOS rewrite from Flutter to React Native and Expo in **three weeks**. We grew from 80 to 500+ users in six months.
-- **Kitchly** — I built a React Native app that turns a cooking video into an editable recipe. Paste a link, check what’s already in your pantry, and add what’s missing to your grocery list. [Read the article](https://clowry.co/blog/kitchly-project-overview/) · [Watch the demo](https://www.youtube.com/watch?v=cVmv7uYjz0s)
+- **[Wunup](https://www.wunup.app/)** — I co-founded a fitness app and shipped the iOS rewrite from Flutter to React Native and Expo in **three weeks**. We grew from 80 to 500+ users in six months.
+- **[Kitchly](https://www.kitchlyapp.com/hackathon)** — I built a React Native app that turns a cooking video into an editable recipe. Paste a link, check what’s already in your pantry, and add what’s missing to your grocery list. [Read the article](https://clowry.co/blog/kitchly-project-overview/) · [Watch the demo](https://www.youtube.com/watch?v=cVmv7uYjz0s)
 - **[Rocket Dollar](https://www.rocketdollar.com/)** — I joined as the third software engineer. I wrote the backend for retirement account transfers and helped build tools that saved our operations team over an hour per customer.
 - **[JST Adventures](https://clowry.co/project/jst-adventures/)** — I built a Next.js storefront for a pen maker. Linking Stripe payments to orders in PostgreSQL lets the owner see which promotions led to sales.
-- **BJSS** — I helped bet365 launch in five U.S. states and built a React dashboard to monitor internal services and third-party APIs.
+- **[BJSS](https://www.cgi.com/en/CGI-completes-acquisition-UK-based-BJSS-deepening-presence-across-key-commercial-industries-public-sector)** — I helped bet365 launch in five U.S. states and built a React dashboard to monitor internal services and third-party APIs.
 - **[Hill Country Aid & Relief](https://hillcountryaid.org/)** — As CTO and board member, I built the website and volunteer signup tools for our disaster relief work in Texas.
 
 ### The people who shaped me
